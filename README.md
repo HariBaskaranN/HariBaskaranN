@@ -81,7 +81,7 @@ Currently, I am pursuing a Full Stack Python . I am passionate about web develop
 <p align="center">
   <b>Thank you for visiting my GitHub profile! </b>
 </p>
-## Hi there 👋
+
 
 <!--
 **HariBaskaranN/HariBaskaranN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
