@@ -11,7 +11,7 @@
   </a>
 </p>
 
-<img align="right" width="240" margin-top:30px src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="240" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ## 👨‍💻 About Me
 
@@ -65,18 +65,7 @@ Currently, I am pursuing a Full Stack Python . I am passionate about web develop
 
 - Full Stack Python
 - Python Backend Development
-- Flask
 - Database Management
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
 
 ## 🎯 My Motto
 
